@@ -8,4 +8,4 @@
 
 Longest strictly increasing subsequence length via patience piles with `bisect_left`. Reads `/input/<id>.in`, writes `/output/<id>.out`. Python 3.13 standard library only.
 
-MIT license.
+MIT License.
