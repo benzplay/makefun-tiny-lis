@@ -6,6 +6,6 @@
 - Prize: $2, 10 paid places. Entry fee: $0, verified free (`entryFeeUsd: null`, 12 Dec 2026).
 - Deadline: 16 Dec 2026 07:00 WIB.
 
-Longest strictly increasing subsequence length via patience piles with `bisect_left`. Reads `/input/<id>.in`, writes `/output/<id>.out`. Python 3.13 standard library only.
+Longest strictly increasing subsequence length via patience piles with `bisect_left`, one answer per case. Reads `/input/<id>.in`, writes `/output/<id>.out`. Python 3.13 standard library only, no network.
 
 MIT License.
